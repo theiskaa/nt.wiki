@@ -1,18 +1,29 @@
-### 📝 Take notes quickly and expeditiously from the terminal.
+```
+  _   _   ___  _____ __   __  _
+ | \ | | / _ \|_   _|\ \ / / / \
+ |  \| || | | | | |   \ V / / _ \
+ | |\  || |_| | | |    | | / ___ \
+ |_| \_| \___/  |_|    |_|/_/   \_\
 
-### Usage: <br>
--  notya [command] <br>
+ 📝 Take notes quickly and expeditiously from the terminal.
 
-### Available Commands:
--  completion  generate the autocompletion script for the specified shell <br>
--  create      Create new note <br>
--  edit        Edit/Update note data <br>
--  help        Help about any command <br>
--  init        Initialize application related files/folders <br>
--  view        View full note data <br>
+Usage:
+  notya [command]
 
-### Flags:
--  -h, --help      help for notya
--  -v, --version   version for notya
+Available Commands:
+  completion  generate the autocompletion script for the specified shell
+  create      Create new note
+  edit        Edit/Update note data
+  help        Help about any command
+  init        Initialize application related files/folders
+  list        List all notya notes
+  remove      Remove/Delete a notya file
+  rename      Change/Update note's name
+  view        View full note data
 
-**Use "notya [command] --help" for more information about a command.**
+Flags:
+  -h, --help      help for notya
+  -v, --version   version for notya
+
+Use "notya [command] --help" for more information about a command.
+```

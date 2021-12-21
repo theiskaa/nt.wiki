@@ -1,5 +1,9 @@
 Create command, takes no arguments, so it has to called as `notya create`
 
+- **Usage**: `notya create [flags]`
+- **Aliases**: `create`, `new`, `make`.
+- **Flags**: `-h`, `--help` -> help for create
+
 #### Command's questions:
 - Enter the name of new note:
 - Do you wanna open note with Vi/Vim, to edit file?

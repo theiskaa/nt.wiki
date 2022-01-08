@@ -6,7 +6,7 @@
 - **Flags**: `-h`, `--help` -> help for remove
 
 ### Remove (take note from arguments)
-<img width="600" alt="remove-2" src="https://user-images.githubusercontent.com/59066341/146974626-c669c45b-3596-40e4-8d5f-3263577fc1be.png">
+<img width="600" alt="remove-2" src="https://user-images.githubusercontent.com/59066341/148656169-f5376b8e-a2e4-44a5-930e-9522f27618a2.png">
 
 ### Remove (choose note from suggestions)
-<img width="600" alt="remove-1" src="https://user-images.githubusercontent.com/59066341/146974726-dbecea95-8d01-433d-a7b9-a7582cce650d.png">
+<img width="600" alt="remove-1" src="https://user-images.githubusercontent.com/59066341/148656167-1a5e63d9-ff54-454b-84d7-b701fcdcb8d7.png">

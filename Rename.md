@@ -8,7 +8,7 @@ And in anyway, it will ask for the new name.
 - **Flags**: `-h`, `--help` -> help for rename
 
 ### Rename (choose note from suggestions)
-<img width="600" alt="rename" src="https://user-images.githubusercontent.com/59066341/146975897-f6b67b9b-d692-4616-9daa-bf5f8d667db2.png">
+<img width="600" alt="rename" src="https://user-images.githubusercontent.com/59066341/148656003-b434e406-c80d-4bdb-a1e8-be3a56b65b06.png">
 
 ### Rename (take note from arguments)
-<img width="600" alt="rename" src="https://user-images.githubusercontent.com/59066341/146976247-04dd1311-2d96-4991-9546-ef91648ef505.png">
+<img width="600" alt="rename" src="https://user-images.githubusercontent.com/59066341/148656028-2c793b00-7293-48b5-a32e-397a4289a4a4.png">

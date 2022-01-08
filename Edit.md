@@ -7,7 +7,7 @@ And then it will open file with VI to edit it.
 - **Flags**: `-h`, `--help` -> help for edit
 
 ### Edit (take note from arguments)
-<img width="600" alt="edit" src="https://user-images.githubusercontent.com/59066341/146977350-9113cd90-0e50-4abd-b257-8593da03723c.png">
+<img width="600" alt="edit" src="https://user-images.githubusercontent.com/59066341/148656096-8b4d06e6-1fd7-413d-aabb-07e39e1c5e16.png">
 
 ### Edit (choose note from suggestions)
-<img width="600" alt="edit" src="https://user-images.githubusercontent.com/59066341/146976894-82b8f9e2-ab37-40f6-8899-5a38de6593dc.png">
+<img width="600" alt="edit" src="https://user-images.githubusercontent.com/59066341/148656083-511f05f8-79d1-40dd-b2f1-f8cff7433d2a.png">

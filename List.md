@@ -5,4 +5,4 @@
 - **Flags**: `-h`, `--help` -> help for list
 
 ### Overview:
-<img width="600" alt="list" src="https://user-images.githubusercontent.com/59066341/146973136-fc242f0c-3cc1-41c9-adfe-910acf3fb622.png">
+<img width="600" alt="list" src="https://user-images.githubusercontent.com/59066341/148655422-5a8e5873-7215-48e8-8e1d-4d3e324d6346.png">

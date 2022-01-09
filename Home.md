@@ -1,5 +1,5 @@
 > **See [help.txt](https://github.com/anonistas/notya/wiki/Settings) of notya** <br>
-> **See [Settings wiki]() to customize notya app**.
+> **See [Settings wiki](https://github.com/anonistas/notya/wiki/Settings) to customize notya app**.
 
 #### Available commands:
 - **[See all notes](https://github.com/anonistas/notya/wiki/List)** - `notya list`

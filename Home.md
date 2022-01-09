@@ -1,6 +1,6 @@
 > **See [help.txt](https://github.com/anonistas/notya/wiki/help.txt) of notya**
 
-#### Available commands:clear
+#### Available commands:
 - **[See all notes](https://github.com/anonistas/notya/wiki/List)** - `notya list`
 - **[View note](https://github.com/anonistas/notya/wiki/View)** - `notya view` or `notya view [name]`
 - **[Copy note](https://github.com/anonistas/notya/wiki/Copy)** - `notya copy` or `notya copy [name]`

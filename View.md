@@ -7,7 +7,7 @@
 - **Flags**: `-h`, `--help` -> help for view
 
 ### View by argument
-<img width="600" alt="empty-note" src="https://user-images.githubusercontent.com/59066341/148655538-e864f64d-3640-49c3-ba2c-65c6ad033573.png">
+<img width="600" alt="empty-note" src="https://user-images.githubusercontent.com/59066341/152651494-9d670325-5eef-4e3b-b712-a52ea5ba2a9e.png">
 
 ### View note from list
-<img width="600" alt="full-note" src="https://user-images.githubusercontent.com/59066341/148655551-66567aea-980d-4a08-a8c3-93f8ca73f506.png">
+<img width="600" alt="full-note" src="https://user-images.githubusercontent.com/59066341/152651473-ccb85ffb-59b8-46d7-bd81-f8ec1d859fb7.png">

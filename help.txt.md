@@ -12,7 +12,6 @@ Usage:
 
 Available Commands:
   completion  generate the autocompletion script for the specified shell
-  copy        Copy the full note
   create      Create new note
   edit        Edit/Update note data
   help        Help about any command

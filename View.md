@@ -1,5 +1,5 @@
 **View command could take "one" argument, and that has to be note-name.** `notya view [name]`<br>
-**But also, it must not take any argument, so it'll show the full list of notes and ask you to select the note that you wanna view.**
+**But also, it mustn't take any argument, it'd show the full list of nodes and ask you to select the note that you wanna view.**
 `notya view`.
 
 - **Usage**: `notya view [flags]`

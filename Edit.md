@@ -1,6 +1,6 @@
 Edit command could take "one" argument, and that has to be note-name. `notya edit [name]` <br> But also, it must not take any argument, so it'll show the full list of notes and ask you to select the note that you wanna edit. `notya edit` <br>
 
-And then it will open file with VI to edit it.
+And then it will open the file with the defined editor (by you) to edit it.
 
 - **Usage**: `notya edit [flags]`
 - **Aliases**: `edit`, `overwrite`, `update`

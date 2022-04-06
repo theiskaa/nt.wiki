@@ -6,8 +6,8 @@ And then it will open file with VI to edit it.
 - **Aliases**: `edit`, `overwrite`, `update`
 - **Flags**: `-h`, `--help` -> help for edit
 
-### Edit (take note from arguments)
+### Edit (take node from arguments)
 <img width="600" alt="edit" src="https://user-images.githubusercontent.com/59066341/148656096-8b4d06e6-1fd7-413d-aabb-07e39e1c5e16.png">
 
-### Edit (choose note from suggestions)
+### Edit (choose node from suggestions)
 <img width="600" alt="edit" src="https://user-images.githubusercontent.com/59066341/148656083-511f05f8-79d1-40dd-b2f1-f8cff7433d2a.png">

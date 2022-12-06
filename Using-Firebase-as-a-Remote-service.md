@@ -7,9 +7,13 @@
 3. Once you are signed in to your Google account, click on the "Add project" button in the Firebase console.
 4. Enter a name for your Firebase project, and then select your country/region. Click on the "Create project" button to create your Firebase project.
 5. After your project is created, click on the "Settings" icon in the left sidebar, and then click on the "Project settings" option.
-6. In the "General" tab, scroll down to the "Your apps" section and click on the "Add app" button.
-7. Select the platform for your app (e.g. Android, iOS, or Web), and then follow the prompts to register your app with Firebase.
-8. After your app is registered, click on the "Add Firebase to your app" button, and follow the prompts to download the Firebase configuration file for your app.
+6. Go to the "Service Accounts" tab in the "Project Settings" section.
+7. Click on the "Generate New Private Key" button.
+
+A JSON file containing your private key will be downloaded to your computer.
+Use the private key file to authenticate with the Firebase Admin SDK and access your Firebase project's resources via `notya`.
+
+> Note: It is important to keep your private key file secure and to never share it with anyone. You should also rotate your private key periodically to maintain the security of your Firebase project.
 
 ---
 

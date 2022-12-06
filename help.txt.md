@@ -12,19 +12,27 @@ Usage:
 
 Available Commands:
   completion  generate the autocompletion script for the specified shell
-  create      Create new note
+  copy        Copy file's body to clipboard
+  create      Create new node(file/folder)
+  cut         Cut the file | copies the file and saves it data to clipboard
   edit        Edit/Update note data
+  fetch       Fetch creates a clone of each node from [Y] service to [X] service
   help        Help about any command
   init        Initialize application related files/folders
-  list        List all notya notes
-  remove      Remove/Delete a notya file
-  rename      Change/Update note's name
+  list        List all notya nodes(files & folders)
+  migrate     Overwrites [Y] service's data with [X] service (in case of [X] service being current running service)
+  mkdir       Create new working directory(folder)
+  push        Pushes all nodes from [X] service to [Y] service(in case, if nodes doesn't exists in [Y] service)
+  remote      Manage remote connections
+  remove      Remove/Delete a notya element
+  rename      Change/Update node's name
   settings    Manage settings of notya
   view        View full note data
 
 Flags:
-  -h, --help      help for notya
-  -v, --version   version for notya
+  -f, --firebase   Run commands base on firebase service
+  -h, --help       help for notya
+  -v, --version    version for notya
 
 Use "notya [command] --help" for more information about a command.
 ```

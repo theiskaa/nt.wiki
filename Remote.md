@@ -1,4 +1,9 @@
-# Remote
+### Available remotes:
+- [Using Firebase as Remote Service](https://github.com/insolite-dev/notya/wiki/Using-Firebase-as-a-Remote-service)
+
+---
+
+## Remote
 Manage remote connections
 
 - **Usage:** `notya remote [flags]` or `notya remote [command]`

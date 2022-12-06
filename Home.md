@@ -24,3 +24,6 @@
 - **[Cut note](https://github.com/insolite-dev/notya/wiki/Cut)** - `notya cut`
 - **[Fetch nodes(files and folders)](https://github.com/insolite-dev/notya/wiki/Fetch)** - `notya fetch` or `notya pull`
 - **[Push nodes(files and folders)](https://github.com/insolite-dev/notya/wiki/Push)** - `notya push`
+- **[Migrate Services(files and folders)](https://github.com/insolite-dev/notya/wiki/Migrate)** - `notya migrate`
+- **[Manage Settings](https://github.com/insolite-dev/notya/wiki/Settings)** - `notya settings`
+- **[Manage Remote Services](https://github.com/insolite-dev/notya/wiki/Remote)** - `notya remote`

@@ -2,7 +2,7 @@
 
 - **Usage**: `notya mkdir [flags]`
 - **Aliases**: `mkdir`, `md`
-- **Flags**: `-h`, `--help` -> help for remove
+- **Flags**: `-h`, `--help` -> help for mkdir
 
 ### Mkdir - provide title via arguments
 <img width="700" alt="mkdir-arg" src="https://user-images.githubusercontent.com/59066341/162008827-11ba9755-44c6-4689-affa-4acec82d8db2.png">

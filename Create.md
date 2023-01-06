@@ -2,8 +2,9 @@ Create command takes one argument, (new node's title), or it could be used witho
 - **Usage**: `notya create [flags]`
 - **Aliases**: `create`, `new`.
 - **Flags**: <br>
+    `-c`, `--content` -> The content of your note file <br>
     `-h`, `--help` -> help for create <br>
-    `-f`, `--folder` -> string   Make a directory via create command
+    `-f`, `--folder` ->  Make a directory via create command
 
 <img width="600" alt="create-normal" src="https://user-images.githubusercontent.com/59066341/152651634-e583f7f2-b645-4aef-a224-b5da2ba53e08.png">
 
